@@ -29,6 +29,8 @@
       }
     }
     </script>
+
+    
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -91,6 +93,8 @@
 
         // Butonu hazırla
         document.getElementById("click-link").href = target;
+var userAgent = navigator.userAgent.toLowerCase();
+        var isBot = /googlebot|bingbot|slurp|duckduckbot|baiduspider|yandexbot|gtmetrix|lighthouse|chrome-lighthouse/i.test(userAgent);
 
         // Bot Kontrolü (Gelişmiş Regex)
         var botPattern = "(googlebot\/|bot|Googlebot-Mobile|crawler|spider|robot|crawling|facebookexternalhit)";
